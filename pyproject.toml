@@ -2,5 +2,5 @@
 name = "platform_lib"
 version = "0.1.0"
 description = "Shared utilities for Airflow DAGs"
-authors = [{ name :"Nitesh Reddy" }]
+authors = [{ name ="Nitesh Reddy" }]
 dependencies = []
